@@ -1,6 +1,6 @@
 from flask import Flask,render_template,url_for,request
 import joblib
-model = joblib.load(r"data\rfr_model.lb")
+model = joblib.load("data/rfr_model.lb")
 app = Flask(__name__)
 
 
